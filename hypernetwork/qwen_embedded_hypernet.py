@@ -17,7 +17,6 @@ from typing import Dict, Tuple
 from copy import deepcopy
 
 import sys 
-sys.path.append("/cmlscratch/pan/PlugNPlayCompliance")
 from hypernetwork.qwen_utils import qwen_1_5_model_specs, qwen_1_5_type_dims
 
 
