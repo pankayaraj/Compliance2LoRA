@@ -1,3 +1,17 @@
+# Compliance2LoRA: Personalizable On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters
+
+This is the official code base for the work "Compliance2LoRA: Personalizable On-Demand Safety Alignment on Arbitrary Policy Subsets via Hypernetwork-Generated LoRA Adapters"
+
+
+<p align="center">
+<a href="https://arxiv.org/abs/2607.27594">📚 Paper</a> &nbsp; | &nbsp;
+<a href="https://github.com/pankayaraj/Compliance2LoRA">💻 Github</a> &nbsp; | &nbsp;
+<a href="https://github.com/pankayaraj/Compliance2LoRA/blob/main/README.md#models">🤗 Models </a> &nbsp; | &nbsp;
+<a href="https://github.com/pankayaraj/Compliance2LoRA/blob/main/README.md#datasets">🗂️ Datasets</a> &nbsp; | &nbsp;
+<a href="https://github.com/pankayaraj/Compliance2LoRA/blob/main/README.md#citation">📜 Citation</a> &nbsp; | &nbsp;
+</p>
+
+
 ## Datasets
 
 ## Models
