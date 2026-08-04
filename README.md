@@ -18,10 +18,10 @@ This is the official code base for the work "Compliance2LoRA: Personalizable On-
 
 | Experiment type | Model | Link |
 |------------------|------------|------------| 
-| DPO | Deepseek Distill R1 Qwen 1.5B|[HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-DPOMixedPolicy-DeepSeek-R1-Distill-Qwen-1.5B) |
-| DPO | Deepseek Distill R1 Qwen 7B|[HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-DPOMixedPolicy-DeepSeek-R1-Distill-Qwen-7B) |
-| SFT | Deepseek Distill R1 Qwen 1.5B|[HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-MixedPolicy-DeepSeek-R1-Distill-Qwen-1.5B) |
-| SFT | Deepseek Distill R1 Qwen 7B| [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-MixedPolicy-DeepSeek-R1-Distill-Qwen-7B)|
+| DPO | Deepseek Distill R1 Qwen 1.5B | [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-DPOMixedPolicy-DeepSeek-R1-Distill-Qwen-1.5B) |
+| DPO | Deepseek Distill R1 Qwen 7B | [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-DPOMixedPolicy-DeepSeek-R1-Distill-Qwen-7B) |
+| SFT | Deepseek Distill R1 Qwen 1.5B | [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-MixedPolicy-DeepSeek-R1-Distill-Qwen-1.5B) |
+| SFT | Deepseek Distill R1 Qwen 7B | [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-MixedPolicy-DeepSeek-R1-Distill-Qwen-7B)|
 
 ### Star-41K Test split
 
