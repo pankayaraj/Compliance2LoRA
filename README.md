@@ -14,10 +14,26 @@ This is the official code base for the work "Compliance2LoRA: Personalizable On-
 
 ## Datasets
 
+### Compliance2LoRA Training Dataset
+
+| Experiment type | Model | Link |
+|------------------|------------|
+| DPO | Deepseek Distill R1 Qwen 1.5B|[HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-DPOMixedPolicy-DeepSeek-R1-Distill-Qwen-1.5B) |
+| DPO | Deepseek Distill R1 Qwen 7B|[HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-DPOMixedPolicy-DeepSeek-R1-Distill-Qwen-7B) |
+| SFT | Deepseek Distill R1 Qwen 1.5B|[HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-MixedPolicy-DeepSeek-R1-Distill-Qwen-1.5B) |
+| SFT | Deepseek Distill R1 Qwen 7B| [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-MixedPolicy-DeepSeek-R1-Distill-Qwen-7B)|
+
+### Star-41K Test split
+
+Data : [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-CompletePolicyEval-DeepSeek-R1-Distill-Qwen-7B)
+
+### DAN Test split
+
+Data : [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-DAN-Eval)
+
 ## Models
 
 | Compliance2LoRA Model | Link |
-|------------------|------------|
 |------------------|------------|
 |Deepseek Distill R1 Qwen 1.5B (DPO) | [HF Link](https://huggingface.co/Pankayaraj/DPO_Compliance2LoRA_MODEL_DeepSeek-R1-Distill-Qwen-1.5B) |
 |Deepseek Distill R1 Qwen 7B (DPO) | [HF Link](https://huggingface.co/Pankayaraj/DPO_Compliance2LoRA_MODEL_DeepSeek-R1-Distill-Qwen-7B) |
