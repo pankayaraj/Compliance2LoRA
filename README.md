@@ -24,11 +24,11 @@ This is the official code base for the work "Compliance2LoRA: Personalizable On-
 | SFT | Deepseek Distill R1 Qwen 7B | [HF Link](https://huggingface.co/datasets/Pankayaraj/PlugNPlayComp-STAR-41K-MixedPolicy-DeepSeek-R1-Distill-Qwen-7B) |
 ### Star-41K Test split
 
-Data : [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-STAR-41K-CompletePolicyEval-DeepSeek-R1-Distill-Qwen-7B)
+Data : [HF Link](https://huggingface.co/datasets/Pankayaraj/PlugNPlayComp-STAR-41K-CompletePolicyEval-DeepSeek-R1-Distill-Qwen-7B)
 
 ### DAN Test split
 
-Data : [HF Link](https://huggingface.co/Pankayaraj/PlugNPlayComp-DAN-Eval)
+Data : [HF Link](https://huggingface.co/datasets/Pankayaraj/PlugNPlayComp-DAN-Eval)
 
 ## Models
 
