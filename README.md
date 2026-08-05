@@ -39,9 +39,18 @@ Data : [HF Link](https://huggingface.co/datasets/Pankayaraj/PlugNPlayComp-DAN-Ev
 |Deepseek Distill R1 Qwen 1.5B (SFT) | [HF Link](https://huggingface.co/Pankayaraj/SFT_Compliance2LoRA_MODEL_DeepSeek-R1-Distill-Qwen-1.5B) |
 |Deepseek Distill R1 Qwen 7B (SFT) | [HF Link](https://huggingface.co/Pankayaraj/SFT_Compliance2LoRA_MODEL_DeepSeek-R1-Distill-Qwen-7B) |
 
+## Dependencies
+
+For requirements run the following after cloning this repo
+
+```
+git clone https://github.com/pankayaraj/Compliance2LoRA.git
+cd Compliance2LoRA/
+pip install -r requirements.txt
+```
 ## Training
 
-For SFT training Deepseek R1 Distill Qwen 1.5B based model follow the following sciript
+For SFT training ```Deepseek R1 Distill Qwen 1.5B``` based model follow the following sciript
 
 ```
 python train_hypernet_sft_mixed_policy.py --model="deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B" --dataset="Pankayaraj/PlugNPlayComp-STAR-41K-MixedPolicy-DeepSeek-R1-Distill-Qwen-1.5B"
@@ -54,9 +63,10 @@ python /cmlscratch/pan/PlugNPlayCompliance/train_hypernet_dpo_mixed_policy.py --
 ```
 
 For ```Deepseek R1 Distill Qwen 7B```  models change it 1.5B to 7B
+
 ## Inference
 
-This is an example script for inference. You need to change the policy attention mask to enable and disable certain reasoning behavours. One potential example of turning on and off two set of polices is show below. 
+This is an example script for inference. You need to change the policy attention mask to enable and disable certain reasoning behavours. One potential example of turning on and off two set of polices is show below. Use the trained models from inference
 
 ```python
 
