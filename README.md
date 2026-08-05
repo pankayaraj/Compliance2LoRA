@@ -17,7 +17,7 @@ This is the official code base for the work "Compliance2LoRA: Personalizable On-
 
 
 <p align="center">
-  <img src="Compliance2LoRA.png" width="400">
+  <img src="Compliance2LoRA.png" width="700">
 </p>
 
 ### Abstract
