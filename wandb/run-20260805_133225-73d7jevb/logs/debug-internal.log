@@ -1,6 +1,0 @@
-{"time":"2026-08-05T13:32:27.363919274-04:00","level":"INFO","msg":"stream: starting","core version":"0.24.1"}
-{"time":"2026-08-05T13:32:27.762673572-04:00","level":"INFO","msg":"stream: created new stream","id":"73d7jevb"}
-{"time":"2026-08-05T13:32:27.763099157-04:00","level":"INFO","msg":"handler: started","stream_id":"73d7jevb"}
-{"time":"2026-08-05T13:32:27.766218389-04:00","level":"INFO","msg":"stream: started","id":"73d7jevb"}
-{"time":"2026-08-05T13:32:27.766228192-04:00","level":"INFO","msg":"writer: started","stream_id":"73d7jevb"}
-{"time":"2026-08-05T13:32:27.766501465-04:00","level":"INFO","msg":"sender: started","stream_id":"73d7jevb"}
