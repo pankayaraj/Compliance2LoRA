@@ -1,0 +1,3 @@
+  0%|                                                                                                                      | 0/29712 [00:00<?, ?it/s]Caching is incompatible with gradient checkpointing in Qwen2DecoderLayer. Setting `past_key_values=None`.
+  0%|                                                                                                           | 4/29712 [00:16<33:14:54,  4.03s/it]
+{'loss': 1.3018, 'grad_norm': 0.6537940502166748, 'learning_rate': 1.41e-05, 'entropy': 1.4951196685433388, 'num_tokens': 18804.0, 'mean_token_accuracy': 0.6610290072858334, 'epoch': 0.0}
